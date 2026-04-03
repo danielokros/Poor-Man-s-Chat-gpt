@@ -1,0 +1,204 @@
+============================================================
+INTELLIGENS AI BÖNGÉSZŐ
+Írj be bármit: keresés, olvasás, képgenerálás.
+============================================================
+
+
+[TE] > keress autószerelőt veszprémben
+
+[AI]: A starofservice.hu oldalon található egy lista autószerelőkről Veszprémben, a nevükkel és címükkel. Például: Autószerelő Veszprém Gépjárműtechnikus 8200 Veszprém. A listában több tucat autószerelő található.
+
+
+[TE] > listázd ki az összes veszprémi autószerelőt az oldalról
+
+[AI]: A starofservice.hu oldalon található veszprémi autószerelők listája:
+
+1.  Autószerelő Veszprém Gépjárműtechnikus, 8200 Veszprém
+2.  Skoda Piedl Gépjárműtechnikus, 8412 Veszprém
+3.  Kertigép Klinika Gépjárműtechnikus, 8412 Veszprém
+4.  Inventor Klíma Kft. Gépjárműtechnikus, 8412 Veszprém
+5.  Akku-Doktor Gépjárműtechnikus, 8200 Veszprém
+6.  Tr-Akku & Oil Akkumulátor És Autóalkatrész Szaküzlet Gépjárműtechnikus, 8200 Veszprém
+7.  Koffer Bőrdíszműszerviz Gépjárműtechnikus, 8412 Veszprém
+8.  Trend-Autó Kft. Gépjárműtechnikus, 8412 Veszprém
+9.  Typo-Bau Kft. Gépjárműtechnikus, 8200 Veszprém
+10. Robitel, Bakonyvári Róbert E.V. Gépjárműtechnikus, 8412 Veszprém
+11. Xektor Kereskedelmi És Szolgáltató Kft. Gépjárműtechnikus, 8412 Veszprém
+12. Telefánt Gsm Gépjárműtechnikus, 8412 Veszprém
+13. Jász-Plasztik Autócentrum Kft Gépjárműtechnikus, 8412 Veszprém
+14. Épületgépészet, Fűtéstechnika Veszprém - Kor-Szer Bt. Gépjárműtechnikus, 8412 Veszprém
+15. Auto Anteus Kft. Gépjárműtechnikus, 8412 Veszprém
+16. Doninba 2003 Kft. Gépjárműtechnikus, 8412 Veszprém
+17. Autóipar Veszprém - Continental Automotive Hungary Kft. (Veszprém) Gépjárműtechnikus, 8412 Veszprém
+18. Mobil Maxima Kft. Gépjárműtechnikus, 8412 Veszprém
+19. Böröcz Autószerviz Kft Gépjárműtechnikus, 8412 Veszprém
+20. Autogenerál 2000 Kft. Gépjárműtechnikus, 8412 Veszprém
+21. Alarm Mv Kft. Gépjárműtechnikus, 8412 Veszprém
+22. Generátor, Légkondi Veszprém - Corecomm Si Kft. Gépjárműtechnikus, 8412 Veszprém
+23. Generál Autóház Kft. Gépjárműtechnikus, 8412 Veszprém
+24. V8 Autómosó Gépjárműtechnikus, 8412 Veszprém
+25. Silverstar Motors Kft. Gépjárműtechnikus, 8412 Veszprém
+26. Pászti Kft. Gépjárműtechnikus, 8412 Veszprém
+27. Takács És Takács Kft. Gépjárműtechnikus, 8412 Veszprém
+28. Szeghalmi László - Stop Autósbolt Gépjárműtechnikus, 8200 Veszprém
+29. Dízel Adagoló Javító - Ferenczi László E.V. Gépjárműtechnikus, 8412 Veszprém
+30. Doninba 2003 Kft Gépjárműtechnikus, 8412 Veszprém
+31. Metál Jármualkatrész Üzlet Gépjárműtechnikus, 8200 Veszprém
+32. Szirbek József Gépjárműtechnikus, 8412 Veszprém
+33. J&P Autótuning Gépjárműtechnikus, 8200 Veszprém
+34. Mobil-Maxima Kft. Gépjárműtechnikus, 8412 Veszprém
+35. Molnár És Zsargó Kft. Gépjárműtechnikus, 8412 Veszprém
+36. Vescan Kft. Gépjárműtechnikus, 8412 Veszprém
+37. Szerviz, Autószerviz Veszprém - Tamás Sándor E.V. Gépjárműtechnikus, 8412 Veszprém
+38. Continental Teves Kft. Gépjárműtechnikus, 8200 Veszprém
+39. Autóalkatrész, Autószerviz Veszprém-Gyulafirátót - Gáspár Sándor E.V. Gépjárműtechnikus, 8412 Veszprém
+40. Subaru Márkakereskedés-Szerviz Gépjárműtechnikus, 8200 Veszprém
+41. Mezőkeresztesi György Gépjárműtechnikus, 8200 Veszprém
+42. Autógyöngy Kft. Gépjárműtechnikus, 8412 Veszprém
+43. Szabó Autószerviz És Autóalkatrész Kereskedés Gépjárműtechnikus, 8200 Veszprém
+44. Auto Anteus Kft. Gépjárműtechnikus, 8200 Veszprém
+45. Bocsky-Fodor Autójavító, Alkatrész-Kereskedelmi És Szolgáltató Kft. Gépjárműtechnikus, 8412 Veszprém
+46. Tr-Bau Kft. Gépjárműtechnikus, 8200 Veszprém
+47. Böröcz Autószerviz Kft. Gépjárműtechnikus, 8200 Veszprém
+48. Piedl Kft. Gépjárműtechnikus, 8200 Veszprém
+49. Szeghalmi László Kálmán Gépjárműtechnikus, 8200 Veszprém
+50. Kertai Iván Gépjárműtechnikus, 8200 Veszprém
+51. Bakonyvári Autójavító És Alkatrészellátó Szolgáltató Bt. Gépjárműtechnikus, 8412 Veszprém
+52. Ro És Roné Csapágy Bt Gépjárműtechnikus, 8200 Veszprém
+53. Doninba 2003 Kft Gépjárműtechnikus, 8412 Veszprém
+54. Karosszéria Javítás Veszprém - Doninba 2003 Kft. Gépjárműtechnikus, 8412 Veszprém
+55. Gázkészülék Szervíz Gépjárműtechnikus, 8412 Veszprém
+56. Autóház Veszprém Kft. Gépjárműtechnikus, 8200 Veszprém
+57. Bényi Autós Műhely Gépjárműtechnikus, 8412 Veszprém
+58. Kisfuvar Kft. Gépjárműtechnikus, 8412 Veszprém
+59. Akkumulátor Értékesítés Gépjárműtechnikus, 8200 Veszprém
+60. Autójavító, Alkatrészellátó És Szolgáltató Bt. Gépjárműtechnikus, 8412 Veszprém
+61. Bocskay - Fodor Kft. Gépjárműtechnikus, 8412 Veszprém
+62. Takács És Takács Szolg.Kft. Gépjárműtechnikus, 8412 Veszprém
+63. Euro- Tech 2000 Kft. Tatra Teherautó Alkatrész Forgalmazás Gépjárműtechnikus, 8200 Veszprém
+64. Fetter És Társa Bt. Gépjárműtechnikus, 8412 Veszprém
+65. Silverstar Motors Kft. (V) Gépjárműtechnikus, 8200 Veszprém
+66. Wolfcar Műanyaghegesztés Autóhűtő, Lökhárító Gépjárműtechnikus, 8412 Veszprém
+67. Nissan Császár Veszprém Gépjárműtechnikus, 8200 Veszprém
+68. Xektor Kft. Gépjárműtechnikus, 8200 Veszprém
+69. Kovács Gusztáv És Fia Gépjárműtechnikus, 8200 Veszprém
+70. Mobil-Maxima Szolgáltató És Kereskedelmi Kft. Gépjárműtechnikus, 8412 Veszprém
+71. Tatay Motor Gépjárműtechnikus, 8412 Veszprém
+72. Weingartner György - Személyautó Javítás, Kisteherautó Javítás, Gumiszerelés, Centrírozás Veszprém Gépjárműtechnikus, 8412 Veszprém
+73. Miklós Tamás Gépjárműtechnikus, 8412 Veszprém
+
+
+[TE] > milyen áraik vannak a Xektor Kft-nek?
+Dolgozom rajta...
+[AI KERDEZ] Szeretnéd, hogy felhívjam a Xektor Kft.-t, vagy megkérdezzek valakit az áraikról?
+
+[TE VALASZOD] > keresd meg neten az áraikat
+
+[AI]: Nem találtam árakat a Xektor Kft.-ről a weben.
+
+
+[TE] > keress egy olyan veszprémi autószerelőt akinek kint van a neten az ára és a telefonszáma is, hogy fel tudjam hívni
+
+[AI]: A qjob.hu oldalon találtam egy telefonszámot: 06 (70) 212-42-06. Az oldalon az is szerepel, hogy Veszprémben az autószerelő munkák átlagos díja 6.400 - 16.000 Ft/óra.
+
+
+[TE] > a gusto étteremben milyen ételek vannak veszprémben?
+20:38:45 [ERROR] [WebAgent] Hiba: 1 validation error for ExtractHyperlinksToolInput
+absolute_urls
+  Input should be a valid boolean, unable to interpret input [type=bool_parsing, input_value='None', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/bool_parsing
+
+[AI]: Hiba történt: 1 validation error for ExtractHyperlinksToolInput
+absolute_urls
+  Input should be a valid boolean, unable to interpret input [type=bool_parsing, input_value='None', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/bool_parsing
+
+
+[TE] > a gusto étteremben milyen ételek vannak veszprémben keresd meg?
+20:39:11 [ERROR] [WebAgent] Hiba: 1 validation error for ExtractHyperlinksToolInput
+absolute_urls
+  Input should be a valid boolean, unable to interpret input [type=bool_parsing, input_value='None', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/bool_parsing
+
+[AI]: Hiba történt: 1 validation error for ExtractHyperlinksToolInput
+absolute_urls
+  Input should be a valid boolean, unable to interpret input [type=bool_parsing, input_value='None', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/bool_parsing
+
+
+[TE] > a pizzasutode.hu oldalon milyen pizzák vannak? mi a telefonszámuk?
+
+[AI]: A pizzasutode.hu oldalon a következő pizzák vannak: Tavaszi, Hawaii, Bolognai, Sonkás, Margaréta, Kukoricás, Erdész, Kolbászos, Songoku, Firenze, Shrek, Mexikói, Bacon, Tarjás, Pizza Dog, Szalámis, Herkules, Tonhalas, Casino, Aladdin, Csirkemelles, Carbonara, Viking, Arizona, Egzotic, Diablo, Texas, 3 kívánság, Töltött extra, Eldorado, Betyár, Barbecues, Magyaros, Huszár, Négysajtos, Hústorony, Budapest, Vadász, Cheddar, Jobbágy, Olasz, Zsivány, Serrano, 5 kívánság. A telefonszámuk: +36 88 444 424
+
+
+[TE] > mi a különbség a maggyaros és a huszár pizza között?
+
+[AI]: A Magyaros pizza paradicsom szósszal, kolbásszal, baconnel, vöröshagymával és sajttal készül, míg a Huszár pizza tejfölös alappal, lilahagymával, baconnel, sajttal, kolbásszal és zöldpaprikával. A fő különbség az alap (paradicsomos vs. tejfölös) és a zöldpaprika a Huszár pizzán.
+
+
+[TE] > csinálj róluk egy képet egymás mellett, hogy tudjak választani kinézet alapján
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > keress cukrászdát veszprémben, írd ki a kínálatukat tortákból
+
+[AI]: A Schőnig Cukrászda Veszprémben található (8200 Veszprém, Kiskőrösi u. 18.). Kínálatukban torták, sütemények és "mennyei mannák" szerepelnek. A telefonszámuk: +36 88 427 526.
+
+
+[TE] > mutasd a kínálatukat és hogy melyik tortában mi van
+
+[AI]: A Schőnig Cukrászda tortáinak ízeiről és árairól a +36 88 427 526 telefonszámon lehet érdeklődni. Az oldalon nincs információ a torták összetevőiről.
+
+
+[TE] > olyan oldalt keress, ahova pontosan ki van írva, hogy milyen torták kaphatók
+Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota. Please migrate to Gemini 2.0 Flash Preview (Image Generation) (models/gemini-2.0-flash-preview-image-generation) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_requests_per_model"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash-exp"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 10
+}
+, retry_delay {
+  seconds: 15
+}
+].
+Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 4.0 seconds as it raised ResourceExhausted: 429 You exceeded your current quota. Please migrate to Gemini 2.0 Flash Preview (Image Generation) (models/gemini-2.0-flash-preview-image-generation) for higher quota limits. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_requests_per_model"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-2.0-flash-exp"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 10
+}
+, retry_delay {
+  seconds: 12
+}
+].
+
+[AI]: Nem találtam olyan oldalt, ahol pontosan ki van írva, hogy milyen torták kaphatók a veszprémi cukrászdákban.
+
+
+[TE] > generálj egy képet ahol egy cocker spániel fut a naplementében egy réten egy febér havanese kutyával
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] >

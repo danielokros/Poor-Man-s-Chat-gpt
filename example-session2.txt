@@ -1,0 +1,54 @@
+============================================================
+INTELLIGENS AI BÖNGÉSZŐ
+Írj be bármit: keresés, olvasás, képgenerálás.
+============================================================
+
+
+[TE] > milyen pizzak vannak a pizzasutode.hu oldalon?
+
+[AI]: A pizzasutode.hu oldalon a következő pizzák érhetők el: Duplán megéri (Tavaszi, Hawaii, Bolognai, Sonkás), Pizza Margaréta, Kukoricás, Sonkás, Bolognai, Hawaii, Tavaszi, Erdész, Kolbászos, Songoku, Firenze, Shrek, Mexikói, Bacon, Tarjás, Pizza Dog, Szalámis, Herkules, Tonhalas, Casino, Aladdin, Csirkemelles, Carbonara, Viking, Arizona, Egzotic, Diablo, Texas, 3 kívánság, Töltött extra, Eldorado, Betyár, Barbecues, Magyaros, Huszár, Négysajtos, Hústorony, Budapest, Vadász, Cheddar, Jobbágy, Olasz, Zsivány, Serrano, 5 kívánság.
+
+
+[TE] > mi a különbség a Bacon és a Tarjás között? Melyik mennyibe kerül?
+
+[AI]: A Bacon pizza baconnel és vöröshagymával készül, a Tarjás pizza füstölt tarjával és csemege kos paprikával. Mindkettő 3450 Ft-ba kerül.
+
+
+[TE] > generálj mind a kettőről képet, hogy el tudjam képzelni őket
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > milyen jégkrémek vannak az oldalon? melyik a legolcsóbb?
+
+[AI]: A pizzasutode.hu oldalon a következő jégkrémek érhetők el: Cookie Dough 100 ml, Chocolate Fudge Brownie 100 ml, Strawberry Cheesecake 100 ml, Cookie Dough 465 ml, Karamel Sutra 465 ml, Vegán Bohemian Raspberry 465 ml, Half Baked 465 ml, Brookies&Cream 465 ml, Magnum Mandula Poharas 440 ml, Magnum Dupla Sós Karamell Poharas 440 ml, Magnum Dupla Gold Karamell Poharas 440 ml, Magnum Dupla Mogyoró Poharas 440 ml. A legolcsóbb a Cookie Dough 100 ml, Chocolate Fudge Brownie 100 ml, Strawberry Cheesecake 100 ml, mindegyik 1490 Ft-ba kerül.
+
+
+[TE] > mutasd a weboldal képernyőjét, mit látsz most?
+Képernyőfotó készítése...
+Screenshot megjelenítve.
+
+[TE] > a telex.hu oldalon mik most a vezető hírek?
+Dolgozom rajta...
+[AI KERDEZ] Szeretnéd, hogy megnézzem a hirstart.hu oldalt is, hátha ott más vezető hírek vannak?
+
+[TE VALASZOD] > azt írd ki, hogy mik most a hírek a telex.hu oldalon
+
+[AI]: A telex.hu oldalon a vezető hírek a következők: Végleg eltiltották a vezetéstől azt a taxist, aki bekokainozva, 130-cal előzve okozott halálos balesetet a reptérre vezető úton; A lakosság közel harmada nem tudna kifizetni egy százezer forintos váratlan kiadást; Nem az a baj a Samsung akkugyárának 133 milliárdos támogatásával, hogy nem teremt munkahelyeket; Meghalt Kálloy Molnár Péter; Hogyan felejthet el egy önkormányzat beszedni 393 millió forintnyi bérleti díjat? 
+
+
+[TE] > Mi történt Kálloy Molnár Péterrel? 
+
+[AI]: Kálloy Molnár Péter meghalt, a színházi szakma mellett tévések és zenészek is búcsúznak tőle.
+
+
+[TE] > miben halt meg, miket tudni a körülményekről?
+
+[AI]: Kálloy Molnár Péter rákban hunyt el, 55 évesen. A betegséget áprilisban diagnosztizálták, és hetek óta kórházban kezelték.
+
+
+[TE] > kicsit bővebben fejtsd ki, hogy milyen betegsége volt
+
+[AI]: Kálloy Molnár Péter április óta küzdött rákkal, de a rák típusa nem került nyilvánosságra. A betegség gyors lefolyású volt, és a színész 55 évesen hunyt el.
+
+
+[TE] >

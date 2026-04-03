@@ -1,0 +1,215 @@
+============================================================
+INTELLIGENS AI BÖNGÉSZŐ
+ Írj be bármit: keresés, olvasás, képgenerálás.
+============================================================
+
+
+[TE] > milyen hírek vannak most a telex.hu oldalon?
+
+[AI]: A telex.hu oldalon a legfrissebb hírek között szerepel egy 4 perce megjelent cikk a szerb titkosszolgálat megbízásából elkövetett gyilkosságról, egy 30 perce megjelent hír egy neonáci terrorszervezet elleni csapásról, valamint egy 31 perce megjelent cikk arról, hogy húszemeletes lakóházakat építhet Újbudán Jellinek Dániel cége. Ezen kívül számos más belföldi, külföldi, gazdasági és tech-tudományos hír is olvasható az oldalon, például MZP ebadóról szóló nyilatkozata, Völner Pál ügyvédkedése, vagy a Corvinus idegen nyelvi kurzusainak kiszervezése.
+
+
+[TE] > hova szerveztek ki a corviuson idegen nyelvi kurzusokat?
+
+[RENDSZERÜZENET]: A Google AI jelenleg túlterhelt (Quota Exceeded).
+    Kérlek várj 1-2 percet, mielőtt újat kérdezel!
+
+
+[TE] > hova szerveztek ki a corviuson idegen nyelvi kurzusokat?
+
+[AI]: A Corvinus Egyetem idegen nyelvi kurzusait "külső szolgáltatókkal, nagykövetségekkel, kulturális intézetekkel és más egyetemekkel kötendő megállapodások révén" szervezik ki. A portugál nyelv oktatása már ebben a modellben működik.
+
+
+[TE] > kicsit hosszabban fejtsd ki, hogy mit ír a cikk
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+[TE] > kicsit hosszabban fejtsd ki, hogy mit ír a cikk
+
+[AI]: A Corvinus Egyetem a jövőben csak az angol és a német nyelv oktatását biztosítja házon belül, a többi nyelv kurzusait külső szolgáltatókkal, nagykövetségekkel, kulturális intézetekkel és más egyetemekkel kötendő megállapodások révén szervezi ki. A portugál nyelv oktatása már ebben a modellben működik. Az egyetem vezetése a döntést azzal indokolja, hogy a nyelvi kurzusok fenntartása túl drága, és a hallgatók érdekeit jobban szolgálja, ha a külső partnerekkel való együttműködés révén szélesebb kínálatból választhatnak, és magasabb színvonalú oktatásban részesülhetnek. A változás nem érinti az angol és német nyelvű képzéseket, amelyek továbbra is az egyetem keretein belül zajlanak. A kiszervezés fokozatosan történik, és az érintett hallgatókat és oktatókat időben tájékoztatják.
+
+
+[TE] > milyen pizzák vannak a pizzasutode.hu oldalon?
+
+[AI]: A pizzasutode.hu oldalon a következő pizzák találhatók:
+
+**Akciós pizzák (2 db akciós pizza 4990 Ft-ért):**
+*   **Duplán megéri:** paradicsom szósz, sonka, kukorica, sajt, oregano (2 495 Ft)
+*   **HAWAII:** paradicsom szósz, sonka, ananász, sajt, oregano (2 495 Ft)
+*   **BOLOGNAI:** paradicsom szósz, bolognai szósz, sajt, oregano (2 495 Ft)
+*   **SONKÁS:** paradicsom szósz, sonka, sajt, oregano (2 495 Ft)
+
+**További pizzák:**
+*   **Pizza Margaréta:** paradicsom szósz, sajt, oregano (2 590 Ft)
+*   **Kukoricás:** paradicsom szósz, kukorica, sajt, oregano (2 780 Ft)
+*   **Sonkás:** paradicsom szósz, sonka, sajt, oregano (2 990 Ft)
+*   **Bolognai:** bolognai szósz, paradicsom szósz, sajt, oregano (2 990 Ft)
+*   **Hawaii:** paradicsom szósz, sonka, ananász, sajt, oregano (3 190 Ft)
+*   **Tavaszi:** sonka, kukorica, sajt, oregano, paradicsom szósz (3 190 Ft)
+*   **Erdész:** paradicsom szósz, sonka, gomba, sajt, oregano (3 190 Ft)
+*   **Kolbászos:** paradicsom szósz, kolbász, kolbász, sajt, oregano (3 190 Ft)
+*   **Songoku:** sonka, gomba, kukorica, sajt, oregano (3 450 Ft)
+*   **Firenze:** tejfölös alap, bolognai szósz, sonka, mozzarella, oregano (3 450 Ft)
+*   **Shrek:** tejfölös alap, fokhagyma, füstölt tarja, gomba, sajt, oregano (3 450 Ft)
+*   **Mexikói:** paradicsom szósz, sonka, kukorica, vörös bab, chili, sajt, oregano (3 450 Ft)
+*   **Bacon:** paradicsom szósz, bacon, bacon, vöröshagyma, sajt, oregano (3 450 Ft)
+*   **Tarjás:** paradicsom szósz, füstölt tarja, füstölt tarja, sajt, csemege kos paprika, oregano (3 450 Ft)
+*   **Pizza Dog:** virsli, kechup, mustár, majonéz, sajt (3 550 Ft)
+*   **Szalámis:** paradicsom szósz, szalámi, szalámi, sajt, csemege kos paprika, oregano (3 550 Ft)
+*   **Herkules:** paradicsom szósz, erős alap, szalámi, szalámi, sajt, csípős pepperóni, oregano (3 550 Ft)
+*   **Tonhalas:** paradicsom szósz, tonhal, vöröshagyma, sajt, oregano (3 550 Ft)
+*   **Casino:** paradicsom szósz, füstölt tarja, kolbász, zöld olíva bogyó, sajt, brokkoli, oregano (3 550 Ft)
+*   **Aladdin:** paradicsom szósz, szalámi, bacon, kukorica, sajt, oregano, TEJFÖL!!!! a tetejére (3 550 Ft)
+*   **Csirkemelles:** tejfölös alap, grillezett csirkemell, ananász, sajt, oregano (3 550 Ft)
+*   **Carbonara:** carbonara alap, sonka, mozzarella, bacon, oregano (3 550 Ft)
+*   **Viking:** tejfölös alap, majonéz, grillezett csirkemell, kukorica, sajt, oregano (3 550 Ft)
+*   **Arizona:** tejfölös alap, kapor, grillezett csirkemell, kukorica, sajt, juhtúró, oregano (3 550 Ft)
+*   **Egzotic:** tejfölös alap, grillezett csirkemell, bacon, füstölt sajt, őszibarack (3 550 Ft)
+*   **Diablo:** tejfölös alap, mustár, grillezett csirkemell, sajt, paradicsom, oregano (3 550 Ft)
+*   **Texas:** tejföl, bacon, bacon, füstölt sajt, szezámmag, oregano (3 550 Ft)
+*   **3 kívánság:** paradicsom szósz, 3 választható feltét, sajt, oregano (3 550 Ft)
+*   **Töltött extra:** paradicsom szósz, 3 választható feltét, sajt, oregano (3 550 Ft)
+*   **Eldorado:** tejfölös alap, torma, füstölt tarja, füstölt sajt, főtt tojás, oregano (3 590 Ft)
+*   **Betyár:** tejfölös alap, erős alap, sonka, szalámi, sajt, paradicsom, főtt tojás, oregano (3 590 Ft)
+*   **Barbecues:** oregano, barbecue szósz, grillezett csirkemell, füstölt sajt, paradicsom (3 590 Ft)
+*   **Magyaros:** paradicsom szósz, kolbász, kolbász, bacon, vöröshagyma, sajt, oregano (3 590 Ft)
+*   **Huszár:** tejfölös alap, lilahagyma, bacon, sajt, kolbász, kolbász, zöldpaprika, oregano (3 590 Ft)
+*   **Négysajtos:** paradicsom szósz, sajt, mozzarella, márvány sajt, oregano, füstölt sajt (3 590 Ft)
+*   **Hústorony:** paradicsom szósz, bolognai szósz, sonka, kolbász, szalámi, bacon, sajt, oregano (3 590 Ft)
+*   **Budapest:** paradicsom szósz, sonka, bacon, vöröshagyma, gomba, borsó, sajt, kolbász, oregano (3 590 Ft)
+*   **Vadász:** paradicsom szósz, sonka, mozzarella, friss gomba, szarvas kolbász, oregano, frissen őrölt bors (3 590 Ft)
+*   **Cheddar:** sajtkrém, sonka, mozzarella, bacon, koktél paradicsom, oregano, cheddar sajt (3 590 Ft)
+*   **Jobbágy:** paradicsom szósz, sonka, sajt, lilahagyma, kaliforniai paprika, kádártai parasztkolbász, oregano, frissen őrölt bors (3 590 Ft)
+*   **Olasz:** (3590 Ft helyett) paradicsom szósz, mozzarella, lilahagyma, olasz csípős szalámi, jalapeno, oregano (2 870 Ft)
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+Dolgozom rajta...
+
+
+
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+Kép generálva.
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+*   **Zsivány:** paradicsom szósz, fokhagyma, mozzarella, lilahagyma, kolozsvári szalonna, friss gomba, juhtúró, frissen őrölt bors, oregano (3 590 Ft)
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+*   **Serrano:** paradicsom szósz, mozzarella, serrano sonka, rukkola, koktél paradicsom, oregano, parmezán (3 690 Ft)
+*   **5 kívánság:** paradicsom szósz, 5 választható feltét, sajt, oregano (3 690 Ft)
+
+
+
+
+[TE] > generálj egy képet a barbecues pizzáról
+[TE] > generálj egy képet a barbecues pizzáról
+Fantáziakép generálása...
+Kép generálva.
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: Túlterhelt a rendszer (Google API Limit). Kérlek várj egy percet, és próbáld újra!
+
+
+[TE] > mi a különbség a jobbágy és a songoku pizza között?
+
+[AI]: A Songoku pizza feltételei: sonka, gomba, kukorica, sajt, oregano, ára 3 450 Ft. A Jobbágy pizza feltételei: paradicsom szósz, sonka, sajt, lilahagyma, kaliforniai paprika, kádártai parasztkolbász, oregano, frissen őrölt bors, ára 3 590 Ft. A fő különbség a feltétekben van: a Songoku gombát és kukoricát tartalmaz, míg a Jobbágy lilahagymát, kaliforniai paprikát, kádártai parasztkolbászt és frissen őrölt borsot. A Jobbágy pizza drágább is.
+
+
+[TE] > 
